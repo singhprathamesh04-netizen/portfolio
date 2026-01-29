@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #111;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: #ff4d4d;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+nav ul li a:hover {
+  color: #ff4d4d;
+}
+
+/* Sections */
+section {
+  padding: 60px;
+  text-align: center;
+}
+
+/* Home */
+#home {
+  height: 90vh;
+  background: #222;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#home span {
+  color: #ff4d4d;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #ff1a1a;
+}
+
+/* Skills */
+.skill-box span {
+  display: inline-block;
+  background: #ddd;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+/* Projects */
+.project-card {
+  background: white;
+  margin: 15px auto;
+  padding: 20px;
+  width: 60%;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+}
+
+/* Contact */
+form input, form textarea {
+  width: 60%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: white;
+  padding: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+  }
+
+  .project-card,
+  form input,
+  form textarea {
+    width: 90%;
+  }
+}

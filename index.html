@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prathamesh | Portfolio</title>
+
+  <!-- ===== CSS MERGED HERE ===== -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background: #111;
+      position: sticky;
+      top: 0;
+    }
+
+    .logo {
+      color: #ff4d4d;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    nav ul li a:hover {
+      color: #ff4d4d;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px;
+      text-align: center;
+    }
+
+    /* Home */
+    #home {
+      height: 90vh;
+      background: #222;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #home span {
+      color: #ff4d4d;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 25px;
+      background: #ff4d4d;
+      border: none;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #ff1a1a;
+    }
+
+    /* Skills */
+    .skill-box span {
+      display: inline-block;
+      background: #ddd;
+      padding: 10px 20px;
+      margin: 10px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+
+    /* Projects */
+    .project-card {
+      background: white;
+      margin: 15px auto;
+      padding: 20px;
+      width: 60%;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+
+    /* Contact */
+    form input, form textarea {
+      width: 60%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+      }
+
+      .project-card, form input, form textarea {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h2 class="logo">MyPortfolio</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h1>Hello, I'm <span>Prathamesh</span></h1>
+    <p>Web Developer | Student</p>
+    <button onclick="hireMe()">Hire Me</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a student learning web development.<br>
+      I enjoy building responsive and user-friendly websites.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-box">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Python</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+      <h3>Event Discovery System</h3>
+      <p>Web app to find nearby events using location.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Salon Booking App</h3>
+      <p>Online appointment booking system.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Message" required></textarea>
+      <br>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Prathamesh | Portfolio</p>
+  </footer>
+
+  <!-- ===== JAVASCRIPT MERGED HERE ===== -->
+  <script>
+    function hireMe() {
+      alert("Thank you for your interest! Please contact me below.");
+    }
+
+    function sendMessage(event) {
+      event.preventDefault();
+      alert("Message sent successfully!");
+    }
+  </script>
+
+</body>
+</html>
